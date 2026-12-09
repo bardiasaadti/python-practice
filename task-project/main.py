@@ -4,18 +4,9 @@ if __name__ == "__main__":
     tsk = TaskManager()
     while True:
         print("""
-        1.add task
-        -------------
-        2.remove task
-        --------------
-        3.search task
-        --------------
-        4.show tasks
-        --------------
-        5.show complete tasks
-        --------------
-        6.show priority
-        --------------
+        1.add task----2.remove task
+        3.search task----4.show tasks
+        5.show complete tasks----6.show priority
         7.exit""")
         choice = input("enter your choice: ")
         if choice not in ("1", "2", "3", "4", "5", "6", "7"):

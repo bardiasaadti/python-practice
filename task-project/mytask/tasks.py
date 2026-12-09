@@ -41,5 +41,3 @@ class TaskManager():
         for task in self.tasks:
             if task["priority"] == priority:
                 print(f"{task["name"]} : {task["priority"]}")
-                return
-        print("the task doesn't exist for search")
