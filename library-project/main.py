@@ -10,7 +10,7 @@ if __name__ == "__main__":
         4.show books
         5.exit""")
         choice = input("enter your choice: ")
-        if not choice == "1" or "2"or "3" or "4" or "5":
+        if choice not in ("1", "2", "3", "4", "5"):
             print("please enter a valid number")
             continue
         if choice == "1":
