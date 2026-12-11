@@ -7,23 +7,18 @@ class BankAccount():
         print(f"{self.owner} : {self.balance}")
     def deposit(self,amount):
         if amount <= 0:
-            print("please enter a positive number.")
-            return
+            raise ValueError("please enter a positive number.")
         else:
             self.balance += amount
     def withdraw(self, amount):
         if amount <= 0:
-            print("amount can not be - or 0")
-            return
+            raise ValueError("amount can not be - or 0")
         elif amount > self.balance:
-            print("not enough!")
-            return
+            raise ValueError("not enough!")
         else:
             self.balance -= amount
 class SavingsAccount(BankAccount):
     def add_interest(self,rate):
         if rate <= 0:
-            print("rate can not be - or 0")
-            return
+            raise ValueError("rate must be positive")
         self.balance += self.balance * rate / 100
-            
