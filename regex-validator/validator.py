@@ -26,6 +26,9 @@ def is_valid_password(text):
         return True
     return False
 
+assert  is_valid_phone("09123456789") == True
+assert  is_valid_phone("0912345678") == False
+assert  is_valid_phone("xx09123456789") == False
 
 if __name__ == "__main__":
     while True:
